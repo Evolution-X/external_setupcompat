@@ -568,7 +568,19 @@ public enum PartnerConfig {
 
   // The flag to allow hide footer bar when IME shown.
   CONFIG_FOOTER_BAR_HIDE_WHEN_IME_SHOWN(
-      PartnerConfigKey.KEY_FOOTER_BAR_HIDE_WHEN_IME_SHOWN, ResourceType.BOOL);
+      PartnerConfigKey.KEY_FOOTER_BAR_HIDE_WHEN_IME_SHOWN, ResourceType.BOOL),
+
+  // The icon for more button
+  CONFIG_MORE_BUTTON_ICON(PartnerConfigKey.KEY_MORE_BUTTON_ICON, ResourceType.DRAWABLE),
+
+  // The icon for back button
+  CONFIG_BACK_BUTTON_ICON(PartnerConfigKey.KEY_BACK_BUTTON_ICON, ResourceType.DRAWABLE),
+
+  // The icon size of back button.
+  CONFIG_BACK_BUTTON_ICON_SIZE(PartnerConfigKey.KEY_BACK_BUTTON_ICON_SIZE, ResourceType.DIMENSION),
+
+  // The background color of back button.
+  CONFIG_BACK_BUTTON_BG_COLOR(PartnerConfigKey.KEY_BACK_BUTTON_BG_COLOR, ResourceType.COLOR);
 
   /** Resource type of the partner resources type. */
   public enum ResourceType {
